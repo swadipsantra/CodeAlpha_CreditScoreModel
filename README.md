@@ -24,7 +24,7 @@ To build a classification model that predicts credit risk using historical finan
 
 ## 📂 Dataset
 
-* Dataset used: **German Credit Data**
+* Dataset used: **german_Credit_data**
 * Contains customer details such as:
 
   * Age
@@ -104,9 +104,9 @@ Visualization is done using **Seaborn Heatmap**.
 
 | Model               | Accuracy |
 | ------------------- | -------- |
-| Logistic Regression | ~XX%     |
-| Decision Tree       | ~XX%     |
-| Random Forest       | ~XX%     |
+| Logistic Regression | 0.665    |
+| Decision Tree       | 1.0      |
+| Random Forest       | 0.97     |
 
 
 ---
@@ -126,7 +126,7 @@ Visualization is done using **Seaborn Heatmap**.
 
 ```bash
 # Clone repository
-git clone https://github.com/your-username/CodeAlpha_CreditScoring
+https://github.com/swadipsantra/CodeAlpha_CreditScoreModel
 
 # Navigate to folder
 cd CodeAlpha_CreditScoring
